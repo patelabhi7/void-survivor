@@ -1,0 +1,38 @@
+VOID SURVIVOR — UNITY / C# EDITION
+Abhiz Gamez | Original 2D survival game
+
+START HERE (Windows)
+1. Close any old Unity Editor project. Unity Hub may remain open.
+2. Right-click the downloaded ZIP in File Explorer and select Extract All.
+   Choose E:\ or any folder with enough space. Do NOT open the ZIP itself.
+3. Open the extracted VOID_SURVIVOR_UNITY_FINAL folder. The Unity project
+   root is the folder that directly contains Assets, Packages and ProjectSettings.
+4. Open Unity Hub > Projects > Add > Add project from disk (sometimes Open).
+   Select that project root and click Select Folder/Open.
+5. Open the project with your installed Unity 6 editor. Wait for first import.
+   Internet may be needed to initialize built-in packages. No Python is needed.
+6. The game scene should open automatically. If not, click the Unity main menu
+   Void Survivor > Open Game. Alternatively, in Project panel double-click
+   Assets > VoidSurvivor > Scenes > VoidSurvivor.
+7. Click the triangle Play button at the top center of Unity.
+8. Click the Game tab if needed. Select 16:9 or Free Aspect.
+9. Choose an operative and battlefield, then click DEPLOY INTO THE VOID.
+   Move with WASD/arrows. Weapons attack automatically. Collect green gems.
+   Esc or PAUSE pauses the game. Select a card to resume when you level up.
+10. On death, or Pause > End Run, result and gold are saved automatically.
+    Return to base, open ARMORY to buy upgrades. FIELD RECORD shows local stats.
+
+Do not copy any assets or scripts to another project. Do not open VS Code,
+run servers or create a new Unity project for this first test.
+
+If the editor asks for a different Unity version, use the Unity 6 LTS version
+already installed. If Safe Mode appears, enter it, open Window > General >
+Console, and send the first red error with its full text. Do not delete files.
+
+If movement fails with an error about UnityEngine.Input, go to Edit >
+Project Settings > Player > Other Settings > Configuration > Active Input
+Handling. Select Input Manager (Old) or Both. Restart Unity if prompted.
+
+NOTE: This edition uses offline PlayerPrefs saves, separate from V11 browser
+saves. Cloud accounts, global leaderboard, CrazyGames SDK and WebGL publishing
+are not integrated in this edition. No Unity executable is bundled.
